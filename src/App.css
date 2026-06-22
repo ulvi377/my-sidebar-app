@@ -1,0 +1,49 @@
+.wrapper {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+
+.sidebar-wrapper {
+  min-width: 280px;
+  max-width: 280px;
+  background-color: #7386D5;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+
+.hover-effect:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+
+.btn-custom {
+  background-color: #2ca6b3;
+  border: none;
+}
+.btn-custom:hover {
+  background-color: #238591;
+}
+
+
+.card-box {
+  max-width: 650px;
+  width: 100%;
+  border: 1px solid #eef2f5;
+}
+
+
+@media (max-width: 768px) {
+  .sidebar-wrapper {
+    position: fixed;
+    height: 100vh;
+    z-index: 1050;
+    left: -280px;
+  }
+  
+
+  .sidebar-wrapper.show {
+    left: 0;
+    box-shadow: 5px 0 15px rgba(0,0,0,0.1);
+  }
+}
